@@ -1,2 +1,11 @@
 # Uber-Ride-Booking-Analysis-Excel
-Uber Ride Booking Analysis using Microsoft Excel – Analyzed NCR ride booking data to identify booking trends, successful bookings, booking value, vehicle-wise performance, and ride distance using PivotTables, Pivot Charts, KPIs, and an interactive dashboard.
+This project focuses on analyzing Uber ride booking data using Microsoft Excel to understand booking trends, revenue performance, vehicle types, cancellations, and customer ratings.
+
+Key Analysis-
+Overall Ride Booking Analysis
+Vehicle Type-wise Booking Analysis
+Total Bookings Analysis
+Revenue Analysis
+Booking Cancellation Analysis
+Customer Ratings Analysis
+Ride Pattern Analysis
